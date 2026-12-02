@@ -1,0 +1,42 @@
+ # Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editor and IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.swn
+
+# Environment and local configuration
+.env
+.env.*
+!.env.example
+*.local
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+
+# Build and dependency outputs
+node_modules/
+dist/
+build/
+coverage/
+out/
+bin/
+obj/
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# .NET user-specific files
+*.user
+*.suo
+*.cache
