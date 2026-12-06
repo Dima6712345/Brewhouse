@@ -23,7 +23,6 @@ Desktop.ini
 
 # Build and dependency outputs
 node_modules/
-dist/
 build/
 coverage/
 out/
